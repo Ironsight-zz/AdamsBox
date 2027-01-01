@@ -337,9 +337,9 @@ namespace Ultima
 			}
 			else if ((idxPath != null) && (MulPath != null))
 			{
-				using (var index = new FileStream(idxPath, FileMode.Open, FileAccess.ReadWrite, FileShare.ReadWrite))
+				using (var index = new FileStream(idxPath, FileMode.Open, FileAccess.Read, FileShare.Read))
 				{
-					Stream = new FileStream(MulPath, FileMode.Open, FileAccess.ReadWrite, FileShare.ReadWrite);
+					Stream = new FileStream(MulPath, FileMode.Open, FileAccess.Read, FileShare.Read);
 					var count = (int)(index.Length / 12);
 					IdxLength = index.Length;
 					var gc = GCHandle.Alloc(Index, GCHandleType.Pinned);
@@ -425,9 +425,9 @@ namespace Ultima
 
 			if ((idxPath != null) && (MulPath != null))
 			{
-				using (var index = new FileStream(idxPath, FileMode.Open, FileAccess.ReadWrite, FileShare.ReadWrite))
+				using (var index = new FileStream(idxPath, FileMode.Open, FileAccess.Read, FileShare.Read))
 				{
-					Stream = new FileStream(MulPath, FileMode.Open, FileAccess.ReadWrite, FileShare.ReadWrite);
+					Stream = new FileStream(MulPath, FileMode.Open, FileAccess.Read, FileShare.Read);
 					var count = (int)(index.Length / 12);
 					IdxLength = index.Length;
 					Index = new Entry3D[count];
