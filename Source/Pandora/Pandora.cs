@@ -247,13 +247,23 @@ namespace TheBox
 
 					var processes = Process.GetProcessesByName(current.ProcessName);
 
-					//Loop through the running processes in with the same name 
+					//Loop through the running processes in with the same name
 					foreach (var process in processes)
 					{
-						//Ignore the current process 
-						if (process.Id != current.Id)
+						try
 						{
-							return process;
+							//Ignore the current process, and ignore processes
+							//with no window yet (e.g. one still starting up or
+							//stuck on the splash screen) - treating those as
+							//"existing" dead-ends every new launch.
+							if (process.Id != current.Id && process.MainWindowHandle != IntPtr.Zero)
+							{
+								return process;
+							}
+						}
+						catch
+						{
+							// Process exited between enumeration and access.
 						}
 					}
 				}

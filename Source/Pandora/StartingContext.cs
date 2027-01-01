@@ -45,10 +45,15 @@ namespace TheBox
 				var proc = Pandora.ExistingInstance;
 				if (proc != null) // Single instance check
 				{
-					//Pandora.Log.WriteError(null, "Double instance detected");
-					//_ = MessageBox.Show("You can't run two instances of Adam's Box at the same time");
-					//  Issue 33:  	 Bring to front if already started - Tarion
+					// Issue 33:  	 Bring to front if already started - Tarion
 					ProcessExtension.BringToFront(proc);
+
+					// This instance must exit here. Falling through to
+					// Application.Run() with no MainForm set leaves the
+					// splash screen up forever ("Searching existing
+					// instances"), and the stuck process then looks like
+					// a live instance to every subsequent launch.
+					Environment.Exit(0);
 				}
 				else
 				{
