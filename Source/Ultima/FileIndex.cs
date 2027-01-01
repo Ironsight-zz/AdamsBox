@@ -57,7 +57,7 @@ namespace Ultima
 				}
 				else
 				{
-					Stream = new FileStream(MulPath, FileMode.Open, FileAccess.ReadWrite, FileShare.ReadWrite);
+					Stream = new FileStream(MulPath, FileMode.Open, FileAccess.Read, FileShare.Read);
 				}
 			}
 
@@ -236,14 +236,17 @@ namespace Ultima
 			 */
 			if (MulPath != null && MulPath.EndsWith(".uop"))
 			{
-				using (var index = new FileStream(MulPath, FileMode.Open, FileAccess.ReadWrite, FileShare.ReadWrite))
+				using (var index = new FileStream(MulPath, FileMode.Open, FileAccess.Read, FileShare.Read))
 				{
-					Stream = new FileStream(MulPath, FileMode.Open, FileAccess.ReadWrite, FileShare.ReadWrite);
+					Stream = new FileStream(MulPath, FileMode.Open, FileAccess.Read, FileShare.Read);
 
 					var fi = new FileInfo(MulPath);
 					var uopPattern = fi.Name.Replace(fi.Extension, "").ToLowerInvariant();
 
-					using (var br = new BinaryReader(Stream))
+					// Read the index from the separate 'index' stream and leave
+					// Stream open for Seek(); disposing a BinaryReader over
+					// Stream would close it.
+					using (var br = new BinaryReader(index, System.Text.Encoding.UTF8, true))
 					{
 						_ = br.BaseStream.Seek(0, SeekOrigin.Begin);
 
