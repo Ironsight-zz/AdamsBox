@@ -501,8 +501,9 @@ namespace Ultima
 					}
 					else
 					{
-						throw new ArgumentException(
-							String.Format("File with hash 0x{0:X8} was not found in hashes dictionary! EA Mythic changed UOP format!", hash));
+						// Unknown entry hash (e.g. EA added a new entry
+						// type). Skip it instead of failing the whole
+						// map load, matching the FileIndex UOP handling.
 					}
 				}
 			}

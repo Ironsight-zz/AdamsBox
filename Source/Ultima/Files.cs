@@ -110,6 +110,31 @@ namespace Ultima
 		/// <param name="path"></param>
 		public static void SetMulPath(string path)
 		{
+			if (String.IsNullOrEmpty(path) || !System.IO.Directory.Exists(path))
+			{
+				return;
+			}
+
+			// Ignore folders that do not look like a UO client install
+			// (e.g. a ClassicUO launcher folder). Re-pointing MulPath
+			// at such a folder would blank every entry and break
+			// map/art loading even though the real client files exist
+			// in the registry-detected directory.
+			var hasClientFiles = false;
+			foreach (var sentinel in new[] { "artLegacyMUL.uop", "map0LegacyMUL.uop", "art.mul", "map0.mul", "anim.mul" })
+			{
+				if (File.Exists(Path.Combine(path, sentinel)))
+				{
+					hasClientFiles = true;
+					break;
+				}
+			}
+
+			if (!hasClientFiles)
+			{
+				return;
+			}
+
 			RootDir = path;
 			foreach (var file in m_Files)
 			{

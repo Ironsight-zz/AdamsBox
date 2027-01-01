@@ -187,7 +187,12 @@ namespace TheBox.Options
 			get => m_DefaultFolder;
 			set
 			{
-				if (value == null || Directory.Exists(value))
+				// Only re-point the client file lookups when an actual
+				// folder was chosen. Setting null here (e.g. finishing
+				// the profile wizard without browsing) used to call
+				// SetMulPath(null) and wipe every MulPath entry, which
+				// made the map (and all other art) fail to load.
+				if (value != null && Directory.Exists(value))
 				{
 					m_DefaultFolder = value;
 
