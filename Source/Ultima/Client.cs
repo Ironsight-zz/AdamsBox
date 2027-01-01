@@ -55,6 +55,37 @@ namespace Ultima
 		/// </summary>
 		public static bool FindLocation(ref int x, ref int y, ref int z, ref int facet)
 		{
+			if (ClassicUOReader.IsClassicUO)
+			{
+				if (!ClassicUOReader.Locked && !ClassicUOReader.Lock())
+				{
+					return false;
+				}
+
+				if (ClassicUOReader.TryRead(out int cx, out int cy, out int cz))
+				{
+					x = cx;
+					y = cy;
+					z = cz;
+					// Facet is not readable from the packed position structure;
+					// leave facet untouched so callers keep the current map.
+					return true;
+				}
+
+				// Locked address went stale (client restarted / reallocated);
+				// re-scan once.
+				ClassicUOReader.Reset();
+				if (ClassicUOReader.Lock() && ClassicUOReader.TryRead(out cx, out cy, out cz))
+				{
+					x = cx;
+					y = cy;
+					z = cz;
+					return true;
+				}
+
+				return false;
+			}
+
 			var lp = LocationPointer;
 			var pc = ProcessStream;
 
@@ -260,6 +291,13 @@ namespace Ultima
 		/// <returns>The calibrated memory location -or- 0 if it could not be found.</returns>
 		public static void Calibrate()
 		{
+			if (ClassicUOReader.IsClassicUO)
+			{
+				ClassicUOReader.Reset();
+				_ = ClassicUOReader.Lock();
+				return;
+			}
+
 			Calibrate(CalibrationInfo.GetList());
 		}
 
@@ -484,6 +522,30 @@ namespace Ultima
 			{
 				Is_Iris2 = true;
 				return hWnd;
+			}
+
+			// ClassicUO uses a dynamic window title ("<character> - ClassicUO ..."),
+			// so enumerate windows and match on the title text instead.
+			ClientWindowHandle classicUO = ClientWindowHandle.Invalid;
+
+			_ = NativeMethods.EnumWindows(
+				(h, lParam) =>
+				{
+					var sb = new System.Text.StringBuilder(256);
+					_ = NativeMethods.GetWindowText(h, sb, sb.Capacity);
+					if (sb.ToString().IndexOf("ClassicUO", System.StringComparison.OrdinalIgnoreCase) >= 0)
+					{
+						classicUO = h;
+						return false;
+					}
+
+					return true;
+				},
+				IntPtr.Zero);
+
+			if (NativeMethods.IsWindow(classicUO) != 0)
+			{
+				return classicUO;
 			}
 
 			return ClientWindowHandle.Invalid;

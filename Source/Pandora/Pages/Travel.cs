@@ -1507,11 +1507,14 @@ namespace TheBox.Pages
 		/// <summary>
 		///     Synchs the travel map with the client
 		/// </summary>
-		private void Synch()
+		private void Synch(bool recalibrate = false)
 		{
 			try
 			{
-				Client.Calibrate();
+				if (recalibrate)
+				{
+					Client.Calibrate();
+				}
 
 				var x = 0;
 				var y = 0;
@@ -1520,11 +1523,17 @@ namespace TheBox.Pages
 
 				var found = Client.FindLocation(ref x, ref y, ref z, ref map);
 
+				if (!found || x < 0 || x >= 6144 || y < 0 || y >= 4096)
+				{
+					return;
+				}
+
 				if (map != -1)
 				{
 					Pandora.Map.Map = (Maps)map;
-					Pandora.Map.Center = new Point(x, y);
 				}
+
+				Pandora.Map.Center = new Point(x, y);
 			}
 			catch (Exception err)
 			{
@@ -1534,7 +1543,7 @@ namespace TheBox.Pages
 
 		private void bSynch_Click(object sender, EventArgs e)
 		{
-			Synch();
+			Synch(true);
 		}
 
 		private void tmr_Tick(object sender, EventArgs e)

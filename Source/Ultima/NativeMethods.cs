@@ -1,4 +1,5 @@
 #region References
+using System;
 using System.Runtime.InteropServices;
 using System.Text;
 
@@ -47,6 +48,14 @@ namespace Ultima
 
 		[DllImport("user32")]
 		public static extern ClientWindowHandle FindWindowA(string lpClassName, string lpWindowName);
+
+		[DllImport("user32.dll", SetLastError = true)]
+		public static extern bool EnumWindows(EnumWindowsProc lpEnumFunc, IntPtr lParam);
+
+		public delegate bool EnumWindowsProc(ClientWindowHandle hWnd, IntPtr lParam);
+
+		[DllImport("user32.dll", CharSet = CharSet.Auto, SetLastError = true)]
+		public static extern int GetWindowText(ClientWindowHandle hWnd, StringBuilder lpString, int nMaxCount);
 
 		/// <summary>
 		///     Swaps from Big to LittleEndian and vise versa
