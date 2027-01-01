@@ -20,7 +20,7 @@ using TheBox.Common;
 namespace TheBox.Data
 {
 	/// <summary>
-	///     Manages the locations for Pandora's box
+	///     Manages the locations for Adam's box
 	/// </summary>
 	public class TravelAgent
 	{

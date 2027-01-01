@@ -89,10 +89,19 @@ namespace TheBox.Common
 		}
 
 		[DllImport("user32.dll")]
-		private static extern int SetForegroundWindow(int hWnd);
+		private static extern bool SetForegroundWindow(IntPtr hWnd);
 
-		[DllImport("User32.dll")]
-		private static extern int SetFocus(int hwnd);
+		[DllImport("user32.dll")]
+		private static extern bool SetFocus(IntPtr hWnd);
+
+		[DllImport("user32.dll")]
+		private static extern uint GetWindowThreadProcessId(IntPtr hWnd, out uint processId);
+
+		[DllImport("kernel32.dll")]
+		private static extern uint GetCurrentThreadId();
+
+		[DllImport("user32.dll")]
+		private static extern bool AttachThreadInput(uint idAttach, uint idAttachTo, bool fAttach);
 
 		[DllImport("User32.dll")]
 		private static extern void keybd_event(byte VK, byte Scan, long Flags, long ExtraInfo);
@@ -137,63 +146,94 @@ namespace TheBox.Common
 				return false;
 			}
 
-			var input = new INPUT[message.Length + 2];
+			// Each character needs a key-down / key-up pair. Sending only
+			// key-down events (the previous behaviour) leaves keys logically
+			// held down, which ClassicUO's console misinterprets and garbles
+			// the text (dropped / reordered characters).
+			var input = new INPUT[message.Length * 2 + 2];
 
-			// We have a window
 			for (int i = 0; i < message.Length; i++)
 			{
-				// Send Text
-				input[i] = new INPUT
-				{
-					type = 0x0001, // Keyboard input
-					U = new InputUnion
-					{
-						ki = new KEYBDINPUT
-						{
-							wVk = 0,
-							wScan = message[i],
-							dwFlags = 0x0004, // KEYEVENTF_UNICODE
-							time = 0,
-							dwExtraInfo = IntPtr.Zero
-						}
-					}
-				};
+				input[i * 2] = MakeUnicodeInput(message[i], keyUp: false);
+				input[i * 2 + 1] = MakeUnicodeInput(message[i], keyUp: true);
 			}
-			// Send Enter
-			input[message.Length] = new INPUT
-			{
-				type = 0x0001, // Keyboard input
-				U = new InputUnion
-				{
-					ki = new KEYBDINPUT
-					{
-						wVk = 0x0D,
-						wScan = 0,
-						dwFlags = 0,
-						time = 0,
-						dwExtraInfo = IntPtr.Zero
-					}
-				}
-			};
-			input[message.Length+1] = new INPUT
-			{
-				type = 0x0001, // Keyboard input
-				U = new InputUnion
-				{
-					ki = new KEYBDINPUT
-					{
-						wVk = 0x0D,
-						wScan = 0,
-						dwFlags = 0x0002, // KEYEVENTF_KEYUP
-						time = 0,
-						dwExtraInfo = IntPtr.Zero
-					}
-				}
-			};
 
-			_ = SetForegroundWindow(handle.ToInt32());
-			SendInput((uint)input.Length, input, Marshal.SizeOf(typeof(INPUT)));
-			return true;
+			// Send Enter
+			input[message.Length * 2] = MakeVirtualKeyInput(0x0D, keyUp: false);
+			input[message.Length * 2 + 1] = MakeVirtualKeyInput(0x0D, keyUp: true);
+
+			if (!FocusClientWindow(handle))
+			{
+				return false;
+			}
+
+			// Give the client a moment to take keyboard focus before the
+			// input batch is delivered to the foreground window.
+			System.Threading.Thread.Sleep(50);
+
+			return SendInput((uint)input.Length, input, Marshal.SizeOf(typeof(INPUT))) == (uint)input.Length;
+		}
+
+		private static INPUT MakeUnicodeInput(char c, bool keyUp)
+		{
+			return new INPUT
+			{
+				type = 0x0001, // Keyboard input
+				U = new InputUnion
+				{
+					ki = new KEYBDINPUT
+					{
+						wVk = 0,
+						wScan = c,
+						dwFlags = keyUp ? (uint)0x0006 : (uint)0x0004, // KEYEVENTF_UNICODE | KEYEVENTF_KEYUP
+						time = 0,
+						dwExtraInfo = IntPtr.Zero
+					}
+				}
+			};
+		}
+
+		private static INPUT MakeVirtualKeyInput(ushort vk, bool keyUp)
+		{
+			return new INPUT
+			{
+				type = 0x0001, // Keyboard input
+				U = new InputUnion
+				{
+					ki = new KEYBDINPUT
+					{
+						wVk = vk,
+						wScan = 0,
+						dwFlags = keyUp ? (uint)0x0002 : (uint)0, // KEYEVENTF_KEYUP
+						time = 0,
+						dwExtraInfo = IntPtr.Zero
+					}
+				}
+			};
+		}
+
+		/// <summary>
+		///     Brings the client window to the foreground and gives it
+		///     keyboard focus. SendInput delivers to the foreground window,
+		///     so merely calling SetForegroundWindow is not enough: the
+		///     client thread must also be attached so SetFocus actually
+		///     moves focus to the client.
+		/// </summary>
+		private static bool FocusClientWindow(IntPtr handle)
+		{
+			uint clientThreadId = GetWindowThreadProcessId(handle, out _);
+			uint currentThreadId = GetCurrentThreadId();
+			bool attached = clientThreadId != 0 && clientThreadId != currentThreadId
+				&& AttachThreadInput(currentThreadId, clientThreadId, true);
+
+			bool focused = SetFocus(handle) && SetForegroundWindow(handle);
+
+			if (attached)
+			{
+				_ = AttachThreadInput(currentThreadId, clientThreadId, false);
+			}
+
+			return focused;
 		}
 
 		/// <summary>
@@ -253,9 +293,9 @@ namespace TheBox.Common
 
 			var macroChar = (byte)key;
 
-			var hwnd = GetClientWindow().ToInt32();
+			var hwnd = GetClientWindow();
 
-			if (hwnd != 0)
+			if (hwnd != IntPtr.Zero)
 			{
 				_ = SetForegroundWindow(hwnd);
 				_ = SetFocus(hwnd);
@@ -333,7 +373,7 @@ namespace TheBox.Common
 				return;
 			}
 
-			_ = SetForegroundWindow(handle.ToInt32());
+			_ = SetForegroundWindow(handle);
 		}
 
 		/// <summary>
@@ -342,7 +382,7 @@ namespace TheBox.Common
 		/// <param name="handle">A pointer to the window handle</param>
 		public static void BringWindowToFront(IntPtr handle)
 		{
-			_ = SetForegroundWindow(handle.ToInt32());
+			_ = SetForegroundWindow(handle);
 		}
 
 		/// <summary>

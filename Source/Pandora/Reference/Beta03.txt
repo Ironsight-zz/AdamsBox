@@ -1,6 +1,6 @@
 Fixes:
 
-- Profiles and other data (including the log file) will be now stored in the Application Data folder. This is a system specific folder ( on WinXP it's located in C:\Documents and Settings\Your_Username\Application Data\Pandora's Box 2\ ). Pandora will automatically move your existing profiles.
+- Profiles and other data (including the log file) will be now stored in the Application Data folder. This is a system specific folder ( on WinXP it's located in C:\Documents and Settings\Your_Username\Application Data\Adam's Box 2\ ). Pandora will automatically move your existing profiles.
 - Fixed a crash occurring when map image generation failed.
 - Installer will now correctly use a custom folder for installation
 - Nudge amount should now be correctly saved even when just typing it rather than using the arrows.

@@ -21,7 +21,7 @@ namespace TheBox.BoxServer
 		public delegate byte[] Message(string typeName, byte[] data, out string answerType);
 
 		/// <summary>
-		///     Occurs when Pandora's Box sends a request to the server
+		///     Occurs when Adam's Box sends a request to the server
 		/// </summary>
 		public static event Message OnMessage;
 

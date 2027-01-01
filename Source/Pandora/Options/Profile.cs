@@ -20,7 +20,7 @@ namespace TheBox.Options
 {
 	[Serializable]
 	/// <summary>
-	/// Defines a profile for Pandora's Box
+	/// Defines a profile for Adam's Box
 	/// </summary>
 	public class Profile
 	{

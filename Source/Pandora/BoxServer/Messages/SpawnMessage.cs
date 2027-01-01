@@ -14,14 +14,14 @@ namespace TheBox.BoxServer
 {
 	[Serializable]
 	/// <summary>
-	/// This message creates a spawn group in Pandora's Box
+	/// This message creates a spawn group in Adam's Box
 	/// </summary>
 	public class SpawnMessage : BoxMessage
 	{
 		private BoxSpawn m_Spawn;
 
 		/// <summary>
-		///     Gets or sets the spawn requested by Pandora's Box
+		///     Gets or sets the spawn requested by Adam's Box
 		/// </summary>
 		public BoxSpawn Spawn { get => m_Spawn; set => m_Spawn = value; }
 

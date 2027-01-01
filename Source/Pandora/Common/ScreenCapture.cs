@@ -14,7 +14,7 @@ using System.Threading;
 namespace TheBox.Common
 {
 	/// <summary>
-	///     Provides screen capturing functions for Pandora's Box
+	///     Provides screen capturing functions for Adam's Box
 	/// </summary>
 	public class ScreenCapture
 	{

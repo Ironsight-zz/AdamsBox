@@ -17,7 +17,7 @@ using System.Reflection;
 [assembly: AssemblyDescription("English string table")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("Pandora's Box")]
+[assembly: AssemblyProduct("Adam's Box")]
 [assembly: AssemblyCopyright("")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]

@@ -89,7 +89,7 @@ namespace TheBox.Forms.ProfileWizard
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "LanguageSelector";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Pandora\'s Box";
+            this.Text = "Adam\'s Box";
             this.TopMost = true;
             this.Load += new System.EventHandler(this.LanguageSelector_Load);
             this.ResumeLayout(false);

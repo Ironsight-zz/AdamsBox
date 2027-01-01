@@ -7,7 +7,7 @@ namespace TheBox.BoxServer
 {
 	[ Serializable, XmlInclude( typeof( BoxData ) ), XmlInclude( typeof( SpawnData ) ), XmlInclude( typeof( PropsData ) ) ]
 	/// <summary>
-	/// This message brings the BoxData object from the server to Pandora's Box
+	/// This message brings the BoxData object from the server to Adam's Box
 	/// </summary>
 	public class ReturnDatafile : BoxMessage
 	{

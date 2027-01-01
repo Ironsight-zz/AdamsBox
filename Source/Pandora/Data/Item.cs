@@ -160,7 +160,7 @@ namespace TheBox.Data
 
 	[Serializable, XmlInclude(typeof(ConstructorDef))]
 	/// <summary>
-	/// Defines an item that can be added through Pandora's Box
+	/// Defines an item that can be added through Adam's Box
 	/// </summary>
 	public class BoxItem : IComparable, ICloneable
 	{

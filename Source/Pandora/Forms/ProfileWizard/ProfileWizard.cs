@@ -101,7 +101,7 @@ namespace TheBox.Forms.ProfileWizard
 			this.SideBarImage = (System.Drawing.Image)resources.GetObject("$this.SideBarImage");
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Profile Wizard";
-			this.Title = "Welcome to Pandora\'s Box Profile Wizard";
+			this.Title = "Welcome to Adam\'s Box Profile Wizard";
 			this.Closing += new System.ComponentModel.CancelEventHandler(this.ProfileWizard_Closing);
 			this.LoadSteps += new System.EventHandler(this.ProfileWizard_LoadSteps);
 		}

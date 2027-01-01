@@ -37,7 +37,7 @@ namespace TheBox.Data
 		/// </summary>
 		public static void GenerateData()
 		{
-			World.Broadcast( BoxConfig.MessageHue, false, "Generating datafile for Pandora's Box. Please wait." );
+			World.Broadcast( BoxConfig.MessageHue, false, "Generating datafile for Adam's Box. Please wait." );
 			DateTime start = DateTime.Now;
 
 			StringDictionary classes = CategorizeClasses();

@@ -1,4 +1,4 @@
-﻿#region Header
+#region Header
 // /*
 //  *    2018 - Pandora - StartingContext.cs
 //  */
@@ -20,7 +20,7 @@ using TheBox.Options;
 namespace TheBox
 {
 	/// <summary>
-	///     The class dealing with the Pandora's startup
+	///     The class dealing with the Adam's startup
 	/// </summary>
 	public class StartingContext : ApplicationContext
 	{
@@ -46,7 +46,7 @@ namespace TheBox
 				if (proc != null) // Single instance check
 				{
 					//Pandora.Log.WriteError(null, "Double instance detected");
-					//_ = MessageBox.Show("You can't run two instances of Pandora's Box at the same time");
+					//_ = MessageBox.Show("You can't run two instances of Adam's Box at the same time");
 					//  Issue 33:  	 Bring to front if already started - Tarion
 					ProcessExtension.BringToFront(proc);
 				}

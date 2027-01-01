@@ -46,7 +46,7 @@
 		<entry name="Hued" text="Hued" />
 	</section>
 	<section name="Tools">
-		<entry name="Startup" text="Run this program when Pandora's Box starts" />
+		<entry name="Startup" text="Run this program when Adam's Box starts" />
 		<entry name="FormTitle" text="Create a new launcher entry" />
 		<entry name="Launcher" text="Launcher" />
 		<entry name="ClientMap" text="Client Map" />
@@ -144,7 +144,7 @@
 		<entry name="Movedown" text="Move Down" />
 		<entry name="ArtPreview" text="Art Preview" />
 		<entry name="TravelFormat"
-			   text="You can define the format used on the send and go commands by using the following terms instead of the respective values:&#xD;&#xA;&#xD;&#xA;{x}, {y}, {z} for the three x,y,z coordinates&#xD;&#xA;{map} for the map name&#xD;&#xA;&#xD;&#xA;Pandora's Box provides you with a custom script that creates a custom GoMap command. The format for this custom command is:&#xD;&#xA;&#xD;&#xA;GoMap {x} {y} {z} {map}&#xD;&#xA;&#xD;&#xA;and it will teleport you to the correct map plane. If you decide to stick with the default commands, you can check the SetMy Map checkbox in order to set your map before going to your destination. Please note that you will have to manually set the map when sending a player." />
+			   text="You can define the format used on the send and go commands by using the following terms instead of the respective values:&#xD;&#xA;&#xD;&#xA;{x}, {y}, {z} for the three x,y,z coordinates&#xD;&#xA;{map} for the map name&#xD;&#xA;&#xD;&#xA;Adam's Box provides you with a custom script that creates a custom GoMap command. The format for this custom command is:&#xD;&#xA;&#xD;&#xA;GoMap {x} {y} {z} {map}&#xD;&#xA;&#xD;&#xA;and it will teleport you to the correct map plane. If you decide to stick with the default commands, you can check the SetMy Map checkbox in order to set your map before going to your destination. Please note that you will have to manually set the map when sending a player." />
 		<entry name="SHA1" text="Server uses SHA1 hashing" />
 		<entry name="Scale" text="Scale pictures of tall items" />
 		<entry name="SetMap" text="SetMy Map on go" />
@@ -174,7 +174,7 @@
 		<entry name="DefLocWarn"
 			   text="By performing this operation you're going to discard any changed you made to your current locations datafiles.&#xD;&#xA;&#xD;&#xA;Are you sure you wish to proceed?" />
 		<entry name="MulManage" text="UO Files Managment" />
-		<entry name="DataFolder" text="View the Pandora's Box Application Data folder." />
+		<entry name="DataFolder" text="View the Adam's Box Application Data folder." />
 		<entry name="Commands" text="Commands" />
 		<entry name="Window" text="Window" />
 		<entry name="SHA1CheckWarn"
@@ -190,7 +190,7 @@
 			   text="This will delete all the locations currently loaded on the selected map.&#xD;&#xA;&#xD;&#xA;Are you sure you wish to proceed?" />
 		<entry name="ImportGroups" text="Import Spawn Groups" />
 		<entry name="Pw" text="Password" />
-		<entry name="MulManage2" text="Click here to manage how Pandora's Box locates the UO files." />
+		<entry name="MulManage2" text="Click here to manage how Adam's Box locates the UO files." />
 		<entry name="UOFolder" text="Ultima Online Folder" />
 		<entry name="UseCustomFolder" text="Specify a custom Ultima Online folder" />
 		<entry name="CustomizeCommands" text="Go and Send commands" />
@@ -214,7 +214,7 @@
 	<section name="Misc">
 		<entry name="FindItem" text="Fine Item" />
 		<entry name="Skills" text="Skills" />
-		<entry name="BoxTitle" text="Pandora's Box : {0} - {1}" />
+		<entry name="BoxTitle" text="Adam's Box : {0} - {1}" />
 		<entry name="Players" text="Players" />
 		<entry name="WebSnd" text="Web Pages and Sounds" />
 		<entry name="AllSkills" text="All Skills" />
@@ -226,7 +226,7 @@
 		<entry name="Connecting" text="Connecting" />
 		<entry name="Log" text="Log File" />
 		<entry name="PassSecurity"
-			   text="In order to access the BoxServer features you must provide Pandora's Box with your game staff account username and password. This is sensitive information and will be treated by Pandora's Box appropriately.&#xD;&#xA;&#xD;&#xA;Your account name will be stored as is in the profiles xml file. The password however will be encoded using a hashing algorithm that is not reversible. This means that the algorithm does loose data in the encoding process, therefore making it extremely hard to retrieve the original password from the encoded result. Pandora's box will only store the encoded password. You can see the result of the encoding in the profile.xml file.&#xD;&#xA;&#xD;&#xA;Your real password is never stored on file by Pandora's Box. It stays in memory only when you enter it for the first time, until you confirm it. Then only the encoded password is stored and exchanged with the BoxServer, which applies the same algorithm on the password stored on the RunUO server to perform authentication." />
+			   text="In order to access the BoxServer features you must provide Adam's Box with your game staff account username and password. This is sensitive information and will be treated by Adam's Box appropriately.&#xD;&#xA;&#xD;&#xA;Your account name will be stored as is in the profiles xml file. The password however will be encoded using a hashing algorithm that is not reversible. This means that the algorithm does loose data in the encoding process, therefore making it extremely hard to retrieve the original password from the encoded result. Adam's box will only store the encoded password. You can see the result of the encoding in the profile.xml file.&#xD;&#xA;&#xD;&#xA;Your real password is never stored on file by Adam's Box. It stays in memory only when you enter it for the first time, until you confirm it. Then only the encoded password is stored and exchanged with the BoxServer, which applies the same algorithm on the password stored on the RunUO server to perform authentication." />
 		<entry name="ProfileImport" text="The profile has been imported succesfully. Do you wish to load it now?" />
 		<entry name="Online" text="Online" />
 		<entry name="DataFolder" text="Data Folder" />
@@ -235,7 +235,7 @@
 		<entry name="ServerChanged"
 			   text="Your server settings have been changed. Do you wish to connect to the Box Server now?" />
 		<entry name="ProfileIOErr"
-			   text="You are tyring to import a profile that has been exported by a more recent version of Pandora's Box.&#xD;&#xA;&#xD;&#xA;Please upgrade your version of Pandora's Box before importing it." />
+			   text="You are tyring to import a profile that has been exported by a more recent version of Adam's Box.&#xD;&#xA;&#xD;&#xA;Please upgrade your version of Adam's Box before importing it." />
 		<entry name="StringListTitle" text="Edit Values" />
 		<entry name="FindLoc" text="Find Location" />
 		<entry name="Edit" text="Right click to edit" />
@@ -258,7 +258,7 @@
 			   text="The wizard couldn't find an installation of Ultima Online on your system. Please specify your Ultima Online folder manually.&#xD;&#xA;&#xD;&#xA;If you don't specify a valid Ultima Online folder, some features like the travel map or the items preview will not be available." />
 		<entry name="EnterName" text="Please enter the name for the new profile:" />
 		<entry name="BoxServer"
-			   text="Enable Box Server for this profile. Check this if your shard installed the scripts pack provided with Pandora's Box." />
+			   text="Enable Box Server for this profile. Check this if your shard installed the scripts pack provided with Adam's Box." />
 		<entry name="FolderFound"
 			   text="The wizard has detected an installation of Ultima Online on your computer located in the folder below. If you wish to use a different location as source for your mul files use the Change button to select a different folder." />
 		<entry name="PassSecurity" text="Click here for information about the security of your account information." />
@@ -268,15 +268,15 @@
 		<entry name="NameMaps"
 			   text="Please provide names for your custom maps.&#xD;&#xA;&#xD;&#xA;Also you can choose to disable one or more maps. Disabled maps will not appear as choices on the travel tab." />
 		<entry name="EndTitle" text="Profile created" />
-		<entry name="Welcome" text="Welcome to Pandora's Box profile wizard" />
+		<entry name="Welcome" text="Welcome to Adam's Box profile wizard" />
 		<entry name="NeedMapName" text="Map names can't be empty. Please complete the form or disable more maps." />
-		<entry name="MulManage" text="Click here to manage the location of each UO file used by Pandora's Box." />
+		<entry name="MulManage" text="Click here to manage the location of each UO file used by Adam's Box." />
 		<entry name="EmptyName"
 			   text="The profile name can't be empty. Please enter a value before proceeding to the next step." />
 		<entry name="Explanation"
-			   text="This wizard will guide you through the process of configuring the most common options for Pandora's Box.&#xD;&#xA;&#xD;&#xA;You will be able to change any of these options later from the configuration panel." />
+			   text="This wizard will guide you through the process of configuring the most common options for Adam's Box.&#xD;&#xA;&#xD;&#xA;You will be able to change any of these options later from the configuration panel." />
 		<entry name="ImgDescription"
-			   text="Pandora's Box will now generate images of your map files for the world map viewer." />
+			   text="Adam's Box will now generate images of your map files for the world map viewer." />
 		<entry name="FolderTitle" text="Ultima Online location" />
 		<entry name="ProfileExists"
 			   text="Another profile named {0} already exists. Please choose a different name before proceeding." />
@@ -289,7 +289,7 @@
 		<entry name="CustomMaps" text="Does your shard use custom maps?" />
 		<entry name="ChooseLang" text="Please select the language you wish to use for this profile:" />
 		<entry name="FilesTitle" text="Map Locations Files" />
-		<entry name="FolderDescription" text="Configure the location of the mul files required to run Pandora's Box" />
+		<entry name="FolderDescription" text="Configure the location of the mul files required to run Adam's Box" />
 		<entry name="NamesTitle" text="Map Names" />
 	</section>
 	<section name="Spawns">
@@ -298,7 +298,7 @@
 		<entry name="Drop" text="Drop Here" />
 		<entry name="Exists" text="That item is already listed." />
 		<entry name="Instructions"
-			   text="Drag and drop entries from Pandora's Box, or use the text field on the right to add them manually." />
+			   text="Drag and drop entries from Adam's Box, or use the text field on the right to add them manually." />
 		<entry name="Added" text="Added" />
 		<entry name="Title" text="Spawn Group Editor" />
 		<entry name="List" text="Creatures List" />
@@ -500,7 +500,7 @@
 			   text="An error has occurred and map {0} has been disabled in this profile. Please review the log for further information on the error." />
 		<entry name="DelConfirm" text="Are you sure you want to delete that item?" />
 		<entry name="DelCurrentProfile"
-			   text="You have choosen to delete the profile currently loaded. This will restart Pandora's Box and erase all the information contained in this profile.&#xD;&#xA;&#xD;&#xA;Are you sure you wish to proceed?" />
+			   text="You have choosen to delete the profile currently loaded. This will restart Adam's Box and erase all the information contained in this profile.&#xD;&#xA;&#xD;&#xA;Are you sure you wish to proceed?" />
 		<entry name="NewLocErr"
 			   text="The new location couldn't be added because the node selected on the category tree was not correct. Please report this bug to the author." />
 		<entry name="GenericError"
@@ -523,7 +523,7 @@
 		<entry name="Animate" text="Animate NPCs" />
 		<entry name="Instructions"
 			   text="Before creating a selection, make sure you create a new entry using the New button, and select it in the combo box in the top left area of the window.&#xD;&#xA;&#xD;&#xA;Selecting hues:&#xD;&#xA;&#xD;&#xA;- Left click and drag to select hues.&#xD;&#xA;- Ctrl + click a hue to deselect it if selected.&#xD;&#xA;- Click a hue, then shift + click another hue to select the whole range of hues between them.&#xD;&#xA;&#xD;&#xA;Once you're happy with your selection make sure you hit the Update button to save your selection to the current template." />
-		<entry name="Title" text="Pandora's Box Hue Picker" />
+		<entry name="Title" text="Adam's Box Hue Picker" />
 		<entry name="SelHue" text="Please select a hue..." />
 		<entry name="DeleteGroup" text="Are you sure you wish to delete this group?" />
 		<entry name="Scale" text="Scale" />
@@ -532,7 +532,7 @@
 		<entry name="NoData"
 			   text="The data you requested is not available on the server. Contact your shard administrator to generate it." />
 		<entry name="ConnectionLost"
-			   text="There has been an error when communicating with the server.&#xD;&#xA;&#xD;&#xA;This can be due to a connection loss, or to an error in the remote script. You can find more details about the error in the BoxLog.txt file in your Pandora's Box folder." />
+			   text="There has been an error when communicating with the server.&#xD;&#xA;&#xD;&#xA;This can be due to a connection loss, or to an error in the remote script. You can find more details about the error in the BoxLog.txt file in your Adam's Box folder." />
 		<entry name="NoServer"
 			   text="The feature you're trying to use requires a connection to a Box Server. Please configure the server in the program options to access it." />
 		<entry name="GenServErr"
@@ -554,7 +554,7 @@
 			   text="Authentication failed: your account hasn't been registered to access this feature. Please contact your shard administrator for registration." />
 		<entry name="Spawn"
 			   text="The saved spawn parameters couldn't be interpreted correctly. Some values might not have been saved properly." />
-		<entry name="AccessLevel" text="Your access level isn't high enough to access Pandora's Box server extensions." />
+		<entry name="AccessLevel" text="Your access level isn't high enough to access Adam's Box server extensions." />
 		<entry name="NotSupported"
 			   text="The requested feature hasn't been installed on the server. Contact your shard administrator to install it." />
 		<entry name="WrongCredentials" text="Authentication failed: the supplied credentials are invalid." />
@@ -701,7 +701,7 @@
 		<entry name="Hgt" text="  Height" />
 		<entry name="RndHue" text="Random Hue" />
 		<entry name="NoMap"
-			   text="In order to use this feature you must specify a map on which the tiling will occur. This is used by Pandora's Box to calculate the height for each tile and is a mandatory parameter." />
+			   text="In order to use this feature you must specify a map on which the tiling will occur. This is used by Adam's Box to calculate the height for each tile and is a mandatory parameter." />
 		<entry name="NoHue" text="No Hue" />
 		<entry name="Drag" text="Drag'n'drop an item from the deco section to quickly add it to the template." />
 		<entry name="AddItems"

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <!-- Allows building these legacy .NET Framework 4.8 WinForms projects with the
+       .NET SDK MSBuild (dotnet msbuild) instead of Visual Studio's MSBuild,
+       which handles non-string .resx resources via preserialized resources. -->
+  <PropertyGroup>
+    <GenerateResourceUsePreserializedResources>true</GenerateResourceUsePreserializedResources>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Resources.Extensions">
+      <HintPath>$(MSBuildThisFileDirectory)Source\Library\System.Resources.Extensions.dll</HintPath>
+    </Reference>
+    <!-- netstandard2.0 dependencies of the 4.0.0.0 System.Resources.Extensions
+         build; not part of .NET Framework 4.8, so they must ship with the app. -->
+    <Reference Include="System.Memory">
+      <HintPath>$(MSBuildThisFileDirectory)Source\Library\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Buffers">
+      <HintPath>$(MSBuildThisFileDirectory)Source\Library\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe">
+      <HintPath>$(MSBuildThisFileDirectory)Source\Library\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics.Vectors">
+      <HintPath>$(MSBuildThisFileDirectory)Source\Library\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

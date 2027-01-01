@@ -20,7 +20,7 @@ namespace TheBox.Buttons
 {
 	[Serializable]
 	/// <summary>
-	/// Describes a menu used in custom buttons in Pandora's Box
+	/// Describes a menu used in custom buttons in Adam's Box
 	/// </summary>
 	public class MenuDef : IButtonFunction, IDisposable, ICloneable
 	{

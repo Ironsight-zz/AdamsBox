@@ -589,7 +589,7 @@ namespace TheBox
 			// 
 			this.Tray.ContextMenu = this.TrayMenu;
 			this.Tray.Icon = (System.Drawing.Icon)resources.GetObject("Tray.Icon");
-			this.Tray.Text = "Pandora\'s Box";
+			this.Tray.Text = "Adam\'s Box";
 			this.Tray.Visible = true;
 			this.Tray.MouseDown += new System.Windows.Forms.MouseEventHandler(this.Tray_MouseDown);
 			// 

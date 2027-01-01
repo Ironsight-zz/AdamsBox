@@ -13,7 +13,7 @@ using System.Runtime.InteropServices;
 namespace TheBox.Common
 {
 	/// <summary>
-	///     Provides logging functionality for Pandora's Box
+	///     Provides logging functionality for Adam's Box
 	/// </summary>
 	public class BoxLog
 	{
@@ -84,7 +84,7 @@ namespace TheBox.Common
 			var memSt = new MEMORYSTATUS();
 			GlobalMemoryStatus(ref memSt);
 
-			m_Stream.WriteLine("Pandora's Box - Log");
+			m_Stream.WriteLine("Adam's Box - Log");
 			m_Stream.WriteLine("Pandora version {0}", Pandora.Version);
 			m_Stream.WriteLine("");
 			m_Stream.WriteLine(DateTime.Now.ToString());

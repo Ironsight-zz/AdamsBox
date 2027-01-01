@@ -69,7 +69,7 @@ namespace TheBox.BoxServer
 
 		/// <summary>
 		/// Converts a BoxSpawn to an actual spawner object. This function is used to generate
-		/// spawn groups created in Pandora's Box
+		/// spawn groups created in Adam's Box
 		/// </summary>
 		/// <param name="spawn">The BoxSpawn object describing the spawn that should be created</param>
 		/// <returns>A Spawner object - null if not valid</returns>

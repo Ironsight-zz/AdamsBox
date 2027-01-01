@@ -17,7 +17,7 @@ using TheBox.Common;
 namespace TheBox.Data
 {
 	/// <summary>
-	///     Provides managment for the Pandora's Box buttons
+	///     Provides managment for the Adam's Box buttons
 	/// </summary>
 	public class ButtonManager
 	{

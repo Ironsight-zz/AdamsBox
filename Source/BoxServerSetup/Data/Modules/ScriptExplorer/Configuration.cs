@@ -52,7 +52,7 @@ namespace TheBox.BoxServer
 		#region Implementation
 
 		/// <summary>
-		/// Registers an account for access to the remote explorer in Pandora's Box
+		/// Registers an account for access to the remote explorer in Adam's Box
 		/// </summary>
 		/// <param name="username">The username that should receive access</param>
 		/// <param name="folders">A list of folder, specified relative to the RunUO folder (must start with "Scripts\\"</param>

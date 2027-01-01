@@ -76,7 +76,7 @@ namespace Box.Misc
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(312, 40);
 			this.label1.TabIndex = 0;
-			this.label1.Text = "You are importing a file from Pandora\'s Box 1 that doesn\'t contain map informatio" +
+			this.label1.Text = "You are importing a file from Adam\'s Box 1 that doesn\'t contain map informatio" +
 							   "n or that contains locations for different maps. Please select which map should " + "be extracted.";
 			// 
 			// button1

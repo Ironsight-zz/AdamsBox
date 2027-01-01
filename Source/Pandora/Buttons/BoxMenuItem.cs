@@ -12,7 +12,7 @@ using System.Windows.Forms;
 namespace TheBox.Buttons
 {
 	/// <summary>
-	///     A menu item used in Pandora's Box custom buttons
+	///     A menu item used in Adam's Box custom buttons
 	/// </summary>
 	public class BoxMenuItem : MenuItem, ICloneable
 	{

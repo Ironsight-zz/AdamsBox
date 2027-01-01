@@ -102,14 +102,14 @@ namespace BoxServerSetup
 			Modules.Add(
 				new BoxModule(
 					"Spawn Groups",
-					"Allows Pandora's Box to use the Spawn Groups feature",
+					"Allows Adam's Box to use the Spawn Groups feature",
 					@"Modules\SpawnGroups\SpawnMessage.cs"));
 
 			// CLIENT LIST
 			Modules.Add(
 				new BoxModule(
 					"Client List",
-					"Allows remote users to view the player population through Pandora's Box",
+					"Allows remote users to view the player population through Adam's Box",
 					@"Modules\ClientList\ClientListMessage.cs",
 					@"Modules\ClientList\ClientListRequest.cs",
 					@"Modules\ClientList\ClientCommand.cs"));

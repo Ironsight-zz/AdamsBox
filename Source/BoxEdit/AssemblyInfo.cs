@@ -14,7 +14,7 @@ using System.Reflection;
 // associated with an assembly.
 //
 [assembly: AssemblyTitle("BoxEdit")]
-[assembly: AssemblyDescription("Editors for Pandora's Datafiles")]
+[assembly: AssemblyDescription("Editors for Adam's Datafiles")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("The Box")]
 [assembly: AssemblyProduct("")]

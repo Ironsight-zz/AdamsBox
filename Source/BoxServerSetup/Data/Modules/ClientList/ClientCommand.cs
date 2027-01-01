@@ -93,7 +93,7 @@ namespace TheBox.BoxServer
 
 					if ( from.AccessLevel == AccessLevel.Administrator || ( from.Account as Server.Accounting.Account ).AccessLevel == AccessLevel.Administrator )
 					{
-						from.SendGump( new Server.Gumps.AdminGump( from, Server.Gumps.AdminGumpPage.AccountDetails_Information, 0, null, "Request from Pandora's Box", target.Account ) );
+						from.SendGump( new Server.Gumps.AdminGump( from, Server.Gumps.AdminGumpPage.AccountDetails_Information, 0, null, "Request from Adam's Box", target.Account ) );
 					}
 					else
 					{

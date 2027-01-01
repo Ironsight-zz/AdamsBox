@@ -427,12 +427,12 @@ namespace TheBox.Editors
 			// menuItem1
 			// 
 			this.menuItem1.Index = 0;
-			this.menuItem1.Text = "Pandora\'s Box 1";
+			this.menuItem1.Text = "Adam\'s Box 1";
 			// 
 			// menuItem2
 			// 
 			this.menuItem2.Index = 1;
-			this.menuItem2.Text = "Pandora\'s Box 2";
+			this.menuItem2.Text = "Adam\'s Box 2";
 			// 
 			// TravelEditor
 			// 

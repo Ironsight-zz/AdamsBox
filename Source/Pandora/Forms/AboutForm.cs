@@ -176,7 +176,7 @@ namespace TheBox.Forms
 			this.groupBox2.Size = new System.Drawing.Size(124, 146);
 			this.groupBox2.TabIndex = 8;
 			this.groupBox2.TabStop = false;
-			this.groupBox2.Text = "Pandora\'s 3.0 staff:";
+			this.groupBox2.Text = "Adam\'s 3.0 staff:";
 			// 
 			// label1
 			// 
@@ -502,7 +502,7 @@ namespace TheBox.Forms
 			this.Icon = (System.Drawing.Icon)resources.GetObject("$this.Icon");
 			this.Name = "AboutForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Pandora\'s Box";
+			this.Text = "Adam\'s Box";
 			this.TopMost = true;
 			this.Load += new System.EventHandler(this.AboutForm_Load);
 			this.Paint += new System.Windows.Forms.PaintEventHandler(this.AboutForm_Paint);

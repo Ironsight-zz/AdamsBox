@@ -9,7 +9,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoxCommonLibrary", "Source\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoxEdit", "Source\BoxEdit\BoxEdit.csproj", "{88322321-AB0D-4EEF-BB10-9B115E952E52}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pandora", "Source\Pandora\Pandora.csproj", "{22374E67-1ED8-4E2A-AED6-3068D7DD2BA5}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdamsBox", "Source\Pandora\Pandora.csproj", "{22374E67-1ED8-4E2A-AED6-3068D7DD2BA5}"
 	ProjectSection(ProjectDependencies) = postProject
 		{585A8775-F9A4-411D-8550-DA6B66814EF8} = {585A8775-F9A4-411D-8550-DA6B66814EF8}
 	EndProjectSection

@@ -29,7 +29,7 @@ namespace TheBox
 	{
 		#region Log
 		/// <summary>
-		///     Gets the Log provider for Pandora's Box
+		///     Gets the Log provider for Adam's Box
 		/// </summary>
 		public static BoxLog Log
 		{
@@ -63,7 +63,7 @@ namespace TheBox
 		}
 
 		/// <summary>
-		///     Gets the MapViewer control used to display the map in Pandora's Box
+		///     Gets the MapViewer control used to display the map in Adam's Box
 		/// </summary>
 		public static MapViewer.MapViewer Map
 		{
@@ -85,7 +85,7 @@ namespace TheBox
 		public static bool ArtLoaded => m_Art != null;
 
 		/// <summary>
-		///     Gets or sets the ArtViewer control used to display the art in Pandora's Box
+		///     Gets or sets the ArtViewer control used to display the art in Adam's Box
 		/// </summary>
 		public static ArtViewer.ArtViewer Art
 		{
@@ -267,7 +267,7 @@ namespace TheBox
 		}
 
 		/// <summary>
-		///     Gets the working folder for Pandora's Box
+		///     Gets the working folder for Adam's Box
 		/// </summary>
 		public static string Folder
 		{
@@ -395,7 +395,7 @@ namespace TheBox
 			=> _profileManager.Profile;
 
 		/// <summary>
-		///     Closes Pandora's Box and creates a new profile
+		///     Closes Adam's Box and creates a new profile
 		/// </summary>
 		public static void CreateNewProfile()
 		{
@@ -859,7 +859,7 @@ namespace TheBox
 					if (proc != null) // Single instance check
 					{
 						Pandora.Log.WriteError(null, "Double instance detected");
-						System.Windows.Forms.MessageBox.Show("You can't run two instances of Pandora's Box at the same time");
+						System.Windows.Forms.MessageBox.Show("You can't run two instances of Adam's Box at the same time");
 						//  Issue 33:  	 Bring to front if already started - Tarion
 						ProcessExtension.BringToFront(proc);
 					}

@@ -1,4 +1,4 @@
-﻿#region Header
+#region Header
 // /*
 //  *    2018 - Pandora - ProfileManager.cs
 //  */
@@ -263,7 +263,7 @@ namespace TheBox
 
 				if (MessageBox.Show(
 						null,
-						"Another instance of Pandora's Box is currently running. Would you like to close it and load the profile you have just imported?",
+						"Another instance of Adam's Box is currently running. Would you like to close it and load the profile you have just imported?",
 						"Profile import succesful",
 						MessageBoxButtons.YesNo,
 						MessageBoxIcon.Question) == DialogResult.Yes)
@@ -296,14 +296,14 @@ namespace TheBox
 
 		#region Profile Import/Export
 		/// <summary>
-		///     Exports a Pandora's Box profile
+		///     Exports a Adam's Box profile
 		/// </summary>
 		/// <param name="p">The profile to export</param>
 		public void ExportProfile()
 		{
 			var dlg = new SaveFileDialog
 			{
-				Filter = "Pandora's Box Profile (*.pbp)|*.pbp"
+				Filter = "Adam's Box Profile (*.pbp)|*.pbp"
 			};
 
 			if (dlg.ShowDialog() == DialogResult.OK)
@@ -323,7 +323,7 @@ namespace TheBox
 		{
 			var dlg = new OpenFileDialog
 			{
-				Filter = "Pandora's Box Profile (*.pbp)|*.pbp"
+				Filter = "Adam's Box Profile (*.pbp)|*.pbp"
 			};
 			Profile p = null;
 

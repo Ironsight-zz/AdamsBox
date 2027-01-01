@@ -17,7 +17,7 @@ using System.Xml.Serialization;
 namespace TheBox.Data
 {
 	/// <summary>
-	///     Describes a location entry for Pandora's travel agent
+	///     Describes a location entry for Adam's travel agent
 	/// </summary>
 	public class Location : IComparable
 	{

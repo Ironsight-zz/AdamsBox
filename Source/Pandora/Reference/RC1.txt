@@ -1,6 +1,6 @@
 Additions:
 
-- Tools: Launcher. Allows to set a number of programs to run with the options of automatically running them when Pandora's Box starts.
+- Tools: Launcher. Allows to set a number of programs to run with the options of automatically running them when Adam's Box starts.
 - Tools: Random Tiler (BoxServer section
 - General: added an option to add to the presets the current text in the speech and web combo boxes (accessed through the context menu).
 - Admin: completed the server launcher. You can now run/stop the server from PB using additional command line parameters as well. Added also support for showing/hiding the console window.

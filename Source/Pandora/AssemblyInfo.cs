@@ -13,8 +13,8 @@ using System.Reflection;
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
 //
-[assembly: AssemblyTitle("Pandora's Box")]
-[assembly: AssemblyDescription("Pandora's Box")]
+[assembly: AssemblyTitle("Adam's Box")]
+[assembly: AssemblyDescription("Adam's Box")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("")]

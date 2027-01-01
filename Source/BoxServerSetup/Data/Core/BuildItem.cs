@@ -4,7 +4,7 @@ using System.Xml.Serialization;
 namespace TheBox.BoxServer
 {
 	/// <summary>
-	/// Defines an item part of a structure created in Pandora's Box
+	/// Defines an item part of a structure created in Adam's Box
 	/// </summary>
 	[ Serializable ]
 	public class BuildItem

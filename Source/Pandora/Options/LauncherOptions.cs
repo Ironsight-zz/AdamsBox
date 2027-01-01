@@ -163,7 +163,7 @@ namespace TheBox.Options
 	}
 
 	/// <summary>
-	///     Provides information about a program that can be launched using Pandora's Box
+	///     Provides information about a program that can be launched using Adam's Box
 	/// </summary>
 	[Serializable]
 	public class LauncherEntry

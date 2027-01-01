@@ -121,7 +121,7 @@ namespace TheBox.Options
 				else
 				{
 					_ = MessageBox.Show(
-						"Please upgrade your version of Pandora's Box.\n\nThe profile you are importing has been created with a more recent version of this software.");
+						"Please upgrade your version of Adam's Box.\n\nThe profile you are importing has been created with a more recent version of this software.");
 				}
 			}
 

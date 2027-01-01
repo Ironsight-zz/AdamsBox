@@ -1,4 +1,4 @@
-﻿#region Header
+#region Header
 // /*
 //  *    2018 - Pandora - LocalizationHelper.cs
 //  */
@@ -246,7 +246,7 @@ namespace TheBox.Localization
 					// English doesn't exist either. This is wrong.
 					_ = MessageBox.Show(
 						String.Format(
-							"Pandora's Box couldn't locate a required component ({0}.dll). Please reinstall the program to address this issue.",
+							"Adam's Box couldn't locate a required component ({0}.dll). Please reinstall the program to address this issue.",
 							DEFAULT_LANGUAGE));
 					Pandora.Log.WriteError(null, DEFAULT_LANGUAGE + ".dll not found. Closing.");
 					Pandora.ClosePandora();
@@ -276,7 +276,7 @@ namespace TheBox.Localization
 			catch (Exception err)
 			{
 				_ = MessageBox.Show(
-					"An unexpected error occurred when loading language files. Details about the error have been recorded in the log file. Pandora's Box will now close.");
+					"An unexpected error occurred when loading language files. Details about the error have been recorded in the log file. Adam's Box will now close.");
 				Pandora.Log.WriteError(err, "Loading resource {0} from assembly in file {1}", resource, file);
 				throw new Exception("Language file corrupted");
 			}

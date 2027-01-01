@@ -30,7 +30,7 @@ namespace TheBox.BoxServer
 	}
 
 	/// <summary>
-	/// Provides methods for authentication for Pandora's Box users
+	/// Provides methods for authentication for Adam's Box users
 	/// </summary>
 	public class Authentication
 	{

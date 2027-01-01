@@ -67,7 +67,7 @@ namespace TheBox.Data
 			DateTime end;
 			TimeSpan duration;
 
-			World.Broadcast( BoxConfig.MessageHue, false, "Pandora's Box is collecting property data. Please wait..." );
+			World.Broadcast( BoxConfig.MessageHue, false, "Adam's Box is collecting property data. Please wait..." );
 			PropsData p = new PropsData();
 
 			p.CreateMasterTable();

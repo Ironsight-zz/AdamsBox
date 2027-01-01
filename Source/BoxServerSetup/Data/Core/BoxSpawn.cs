@@ -7,7 +7,7 @@ namespace TheBox.Data
 {
 	[ Serializable, XmlInclude( typeof( BoxSpawnEntry ) ) ]
 	/// <summary>
-	/// Describes a spawn group created in Pandora's Box
+	/// Describes a spawn group created in Adam's Box
 	/// </summary>
 	public class BoxSpawn : IComparable, ICloneable
 	{

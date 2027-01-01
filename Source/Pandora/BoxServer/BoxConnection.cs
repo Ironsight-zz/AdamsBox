@@ -20,7 +20,7 @@ namespace TheBox.BoxServer
 	public class BoxConnection
 	{
 		/// <summary>
-		///     Occurs when the online state of Pandora's Box is changed
+		///     Occurs when the online state of Adam's Box is changed
 		/// </summary>
 		public event EventHandler OnlineChanged;
 

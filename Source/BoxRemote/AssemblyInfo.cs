@@ -14,10 +14,10 @@ using System.Reflection;
 // associated with an assembly.
 //
 [assembly: AssemblyTitle("BoxServer")]
-[assembly: AssemblyDescription("Remote server for Pandora's Box")]
+[assembly: AssemblyDescription("Remote server for Adam's Box")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Arya")]
-[assembly: AssemblyProduct("Pandora's Box")]
+[assembly: AssemblyProduct("Adam's Box")]
 [assembly: AssemblyCopyright("")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]

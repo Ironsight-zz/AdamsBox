@@ -17,7 +17,7 @@ using System.Reflection;
 [assembly: AssemblyDescription("Default Buttons")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("Pandora's Box")]
+[assembly: AssemblyProduct("Adam's Box")]
 [assembly: AssemblyCopyright("")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]

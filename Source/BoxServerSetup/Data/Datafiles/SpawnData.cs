@@ -56,7 +56,7 @@ namespace TheBox.BoxServer
 		/// </summary>
 		private static void OnGenSpawnData( CommandEventArgs e )
 		{
-			World.Broadcast( BoxConfig.MessageHue, false, "Generating spawn data for Pandora's Box" );
+			World.Broadcast( BoxConfig.MessageHue, false, "Generating spawn data for Adam's Box" );
 
 			DateTime start = DateTime.Now;
 

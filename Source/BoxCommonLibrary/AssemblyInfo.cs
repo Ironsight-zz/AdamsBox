@@ -14,7 +14,7 @@ using System.Reflection;
 // associated with an assembly.
 //
 [assembly: AssemblyTitle("Box Common Library")]
-[assembly: AssemblyDescription("Common data and functions for Pandora's Box")]
+[assembly: AssemblyDescription("Common data and functions for Adam's Box")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("TheBox")]
 [assembly: AssemblyProduct("BoxCL")]

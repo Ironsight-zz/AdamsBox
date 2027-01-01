@@ -228,7 +228,7 @@ namespace TheBox.TravelAgent
 			// miImport
 			// 
 			this.miImport.Index = 0;
-			this.miImport.Text = "Pandora\'s Box 1";
+			this.miImport.Text = "Adam\'s Box 1";
 			this.miImport.Click += new System.EventHandler(this.miImport_Click);
 			// 
 			// menuItem9
@@ -607,7 +607,7 @@ namespace TheBox.TravelAgent
 			this.Menu = this.mMain;
 			this.Name = "TravelAgentForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Travel Agent for Pandora\'s Box";
+			this.Text = "Travel Agent for Adam\'s Box";
 			this.Closing += new System.ComponentModel.CancelEventHandler(this.TravelAgentForm_Closing);
 			this.groupBox1.ResumeLayout(false);
 			this.grpPoint.ResumeLayout(false);
